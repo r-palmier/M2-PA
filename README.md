@@ -31,6 +31,7 @@ Chaque livret porte un **numéro de version** sur sa couverture et en pied de pa
 | `DOCS/suivi/PLAN.md` | Plan par jalons |
 | `DOCS/suivi/PROGRESS.md` | Avancement, session par session |
 | `DOCS/suivi/REGISTRE_DECISIONS.md` | Décisions (DEC-0xx) et **liste unique** des questions ouvertes |
+| `DOCS/suivi/DEMANDE_INSERM.md` | Brouillon de demande d'accès à un équipement EEG |
 | `DOCS/suivi/BIBLIOGRAPHIE.md` | **Bibliographie unique** (S01…) et provenance des informations |
 | `DOCS/suivi/journal/` | Journal d'expériences et modèle de fiche de séance |
 | `DOCS/_interne/archives/` | Documents historiques. Ne pas modifier |

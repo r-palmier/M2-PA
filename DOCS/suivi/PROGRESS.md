@@ -4,6 +4,18 @@ Format : la plus récente en haut. Une entrée par session. Garder court.
 
 ---
 
+## 2026-12-02 (17) — Brouillon de demande à l'Inserm
+**Fait**
+- `DOCS/suivi/DEMANDE_INSERM.md` rédigé (demandé par Robin). Non envoyé.
+
+**Décisions**
+- Aucune.
+
+**Prochaine étape**
+- Robin relit, choisit le destinataire, complète la signature et envoie ; devis matériel (suite de 0.6).
+
+---
+
 ## 2026-12-02 (16) — Documentation réunie sur `main`
 **Fait**
 - Livrets régénérés ; toute la documentation est sur la branche `main`.
