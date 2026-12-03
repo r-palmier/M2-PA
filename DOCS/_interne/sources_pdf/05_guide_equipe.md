@@ -182,7 +182,7 @@ Chaque rôle a un **responsable** (il décide et rend compte), pas forcément un
 _Jour et heure du point hebdomadaire : à compléter._
 
 ## 4. Outils
-- **Code et documentation :** le dépôt git privé `M2-PA` sur GitHub (créé le 2 décembre 2026). Une branche par tâche, fusion par pull request relue par une autre personne.
+- **Code et documentation :** le dépôt git public `M2-PA` sur GitHub (créé le 2 décembre 2026). Une branche par tâche, fusion par pull request relue par une autre personne.
 - **Tâches :** tickets du dépôt (issues) ou tableau Kanban, _à choisir_.
 - **Discussion :** _à compléter_ (Discord, Teams…). Les décisions prises en discussion sont **recopiées dans le registre**, sinon elles n'existent pas.
 - **Données EEG :** jamais dans git ni sur un drive personnel. Voir *Éthique, sécurité et données, ch. 1*.

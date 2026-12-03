@@ -7,7 +7,7 @@ Règle : une étape = une session de travail. L'avancement est suivi dans `DOCS/
 Ordre conseillé : 0.6 → 0.2 → 0.3 → 0.4 et 0.5.
 - [x] 0.1 Ranger l'archive et créer les documents de cadrage (note jury, charte, plan).
 - [ ] 0.2 Réunion d'équipe : valider la charte, attribuer les rôles, valider les jalons.
-- [x] 0.3 Créer le dépôt git commun et y importer ce dossier (dépôt privé `M2-PA`). Reste à faire : le dossier actuel est sur OneDrive, placer le dépôt, et surtout `data/`, hors de tout dossier synchronisé (plan de gestion des données).
+- [x] 0.3 Créer le dépôt git commun et y importer ce dossier (dépôt public `M2-PA`). Reste à faire : le dossier actuel est sur OneDrive, placer le dépôt, et surtout `data/`, hors de tout dossier synchronisé (plan de gestion des données).
 - [ ] 0.4 Obtenir de l'école : échéances, critères du jury, budget, règles pour les essais sur des volontaires.
 - [x] 0.5 Questions SSVEP et EOG réglées en interne (DEC-023, DEC-025). À faire confirmer par le jury avec 0.4 : DEC-023, et l'EOG seulement si ce capteur est utilisé.
 - [ ] 0.6 Demande à l'Inserm (prêt ou enregistrement sur place) et demandes de devis matériel (DEC-021, DEC-022).

@@ -4,6 +4,18 @@ Format : la plus récente en haut. Une entrée par session. Garder court.
 
 ---
 
+## 2026-12-03 (18) — Dépôt public
+**Fait**
+- Dépôt `M2-PA` passé en public. Personne d'invité pour l'instant.
+
+**Attention**
+- Tout ce qui est poussé est visible de tous : ni donnée de participant, ni coordonnée personnelle, ni secret.
+
+**Prochaine étape**
+- Relire et envoyer la demande à l'Inserm, puis devis matériel.
+
+---
+
 ## 2026-12-02 (17) — Brouillon de demande à l'Inserm
 **Fait**
 - `DOCS/suivi/DEMANDE_INSERM.md` rédigé (demandé par Robin). Non envoyé.
