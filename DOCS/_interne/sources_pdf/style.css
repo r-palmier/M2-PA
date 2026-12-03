@@ -1,0 +1,78 @@
+/* Mise en page des livrets PDF (A4). Modifier ici, puis relancer tools/build_pdf.py. */
+@page {
+  size: A4;
+  margin: 18mm 16mm 18mm 16mm;
+  @bottom-left { font: 8pt "Segoe UI", Arial, sans-serif; color: #777; }
+  @bottom-right { content: "page " counter(page) " / " counter(pages); font: 8pt "Segoe UI", Arial, sans-serif; color: #777; }
+}
+
+:root { --encre: #1d2330; --accent: #1f5f8b; --doux: #eef3f7; --trait: #c9d3dc; }
+html { font: 10pt/1.45 "Segoe UI", Arial, sans-serif; color: var(--encre); }
+body { margin: 0; }
+
+/* Couverture */
+.couverture { height: 245mm; display: flex; flex-direction: column; justify-content: center; break-after: page; }
+.couverture .projet { color: var(--accent); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; font-size: 9pt; }
+.couverture .titre { font-size: 30pt; line-height: 1.1; margin: 4mm 0 3mm; border: 0; break-before: avoid; }
+.couverture .sous-titre { font-size: 13pt; color: #445; max-width: 150mm; }
+.couverture table.meta { margin-top: 14mm; width: auto; font-size: 10pt; }
+.couverture table.meta th { background: none; color: #667; text-align: left; padding-right: 8mm; }
+.couverture table.meta td, .couverture table.meta th { border: 0; padding: 1.2mm 0; }
+.couverture .note-version { margin-top: 10mm; font-size: 8pt; color: #889; }
+
+/* Bandeau des documents courts */
+.bandeau { border-bottom: 2px solid var(--accent); margin-bottom: 5mm; padding-bottom: 2mm; }
+.bandeau .titre { font-size: 17pt; margin: 0 0 1mm; border: 0; break-before: avoid; }
+.bandeau p { margin: .5mm 0; }
+.bandeau .meta { font-size: 8.5pt; color: #667; }
+
+/* Titres */
+h1 { font-size: 17pt; color: var(--accent); border-bottom: 2px solid var(--accent); padding-bottom: 1.5mm; margin: 0 0 4mm; break-before: page; }
+h2 { font-size: 12.5pt; color: var(--encre); margin: 6mm 0 2mm; break-after: avoid; }
+h3 { font-size: 10.5pt; color: var(--accent); margin: 4mm 0 1.5mm; break-after: avoid; }
+h1 + p, h2 + p, h3 + p { break-before: avoid; }
+.bandeau + h2 { margin-top: 2mm; }
+
+/* Sommaire (markdown [TOC]) */
+.toc { background: var(--doux); padding: 3mm 6mm; border-radius: 2mm; margin: 3mm 0 5mm; }
+.toc ul { list-style: none; padding-left: 0; margin: 0; }
+.toc > ul > li { font-weight: 600; margin-top: 1.5mm; }
+.toc ul ul { padding-left: 5mm; font-weight: 400; font-size: 9pt; }
+.toc a { color: var(--encre); text-decoration: none; }
+
+/* Texte */
+p { margin: 1.5mm 0 2mm; }
+ul, ol { margin: 1mm 0 2mm; padding-left: 6mm; }
+li { margin: .6mm 0; }
+blockquote { margin: 3mm 0; padding: 2mm 5mm; border-left: 3px solid var(--accent); background: var(--doux); }
+code { font: 8.5pt Consolas, "Courier New", monospace; background: #f1f3f5; padding: 0 1mm; border-radius: 1mm; overflow-wrap: anywhere; }
+pre { background: #f4f6f8; padding: 3mm; border-radius: 2mm; break-inside: avoid; white-space: pre-wrap; }
+pre code { background: none; padding: 0; word-break: normal; }
+a { color: var(--accent); overflow-wrap: anywhere; }
+hr { border: 0; border-top: 1px solid var(--trait); margin: 4mm 0; }
+.encadre { background: var(--doux); border-radius: 2mm; padding: 2mm 5mm; margin: 3mm 0; }
+.saut-page { break-after: page; }
+.sans-saut { break-before: auto !important; margin-top: 8mm; }
+.intro-titre { font-size: 12.5pt; font-weight: 700; margin: 5mm 0 2mm; }
+.court h1 { break-before: auto; margin-top: 6mm; }
+
+/* Tableaux */
+table { width: 100%; border-collapse: collapse; margin: 2mm 0 4mm; font-size: 9pt; }
+th { background: var(--accent); color: #fff; text-align: left; font-weight: 600; }
+th, td { border: 1px solid var(--trait); padding: 1.3mm 2mm; vertical-align: top; }
+tbody tr:nth-child(even) td { background: #f6f8fa; }
+tr { break-inside: avoid; }
+thead { display: table-header-group; }
+table.wide { font-size: 7.4pt; }
+table.wide th, table.wide td { padding: 1mm 1.3mm; }
+
+/* Étiquettes de statut */
+.tag { font-size: .85em; font-weight: 600; padding: 0 .8mm; border-radius: .8mm; white-space: nowrap; }
+.tag-declare { background: #dff2e3; color: #1d6b32; }
+.tag-orientation { background: #e3ecfa; color: #24508f; }
+.tag-proposition { background: #fff1d6; color: #8a5a00; }
+.tag-avalider { background: #efe5fa; color: #5d3591; }
+.tag-exclu { background: #f9e0e0; color: #9b2424; }
+.tag-remplacee { background: #ececec; color: #555; }
+.tag-averifier { background: #fde8d8; color: #a2470f; }
+.tag-inconnu { background: #ececec; color: #555; }

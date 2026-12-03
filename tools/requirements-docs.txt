@@ -1,0 +1,3 @@
+# Dépendances de l'outil de génération des livrets PDF (tools/build_pdf.py).
+# Distinct du requirements.txt du code EEG, qui sera figé à J0.
+markdown==3.11.4
